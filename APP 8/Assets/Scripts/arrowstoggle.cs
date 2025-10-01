@@ -1,0 +1,131 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+
+public class arrowstoggle : MonoBehaviour
+{
+    public Toggle winterToggle;
+    public Image winterBackground;
+    public Toggle summerToggle;
+    public Image summerBackground;
+
+    [Header("Colors")]
+    public Color onColor = Color.green;
+    public Color offColor = Color.red;
+
+    // References to the seasonal objects
+    private GameObject winterObject;
+    private GameObject summerObject;
+
+    void Start()
+    {
+        // Initialize toggles to off state
+        if (winterToggle) winterToggle.SetIsOnWithoutNotify(false);
+        if (summerToggle) summerToggle.SetIsOnWithoutNotify(false);
+
+        UpdateToggleColor(winterBackground, false);
+        UpdateToggleColor(summerBackground, false);
+
+        // Add listeners
+        if (winterToggle) winterToggle.onValueChanged.AddListener(OnWinterToggleChanged);
+        if (summerToggle) summerToggle.onValueChanged.AddListener(OnSummerToggleChanged);
+
+        // Try to find the objects at start (they might not exist yet)
+        FindSeasonObjects();
+    }
+
+    // Call this method when your AR object is spawned
+    //public void OnARObjectSpawned(GameObject spawnedObject)
+    //{
+    //    // Find the seasonal objects within the spawned prefab
+    //    FindSeasonObjectsInHierarchy(spawnedObject);
+
+    //    // Set initial state based on toggles
+    //    UpdateSeasonVisibility();
+    //}
+
+    private void FindSeasonObjects()
+    {
+        // Try to find by tag (will only find active objects)
+        winterObject = GameObject.FindGameObjectWithTag("direc");
+        summerObject = GameObject.FindGameObjectWithTag("bi");
+    }
+
+    private void FindSeasonObjectsInHierarchy(GameObject parent)
+    {
+        // Search through all children (even inactive ones)
+        foreach (Transform child in parent.transform)
+        {
+            if (child.CompareTag("direc"))
+            {
+                winterObject = child.gameObject;
+            }
+            else if (child.CompareTag("bi"))
+            {
+                summerObject = child.gameObject;
+            }
+
+            // Recursively search deeper children
+            if (child.childCount > 0)
+            {
+                FindSeasonObjectsInHierarchy(child.gameObject);
+            }
+        }
+    }
+
+    public void OnWinterToggleChanged(bool isOn)
+    {
+        if (isOn && summerToggle.isOn)
+        {
+            summerToggle.isOn = false;
+        }
+
+        UpdateSeasonVisibility();
+        UpdateToggleColors();
+    }
+
+    public void OnSummerToggleChanged(bool isOn)
+    {
+        if (isOn && winterToggle.isOn)
+        {
+            winterToggle.isOn = false;
+        }
+
+        UpdateSeasonVisibility();
+        UpdateToggleColors();
+    }
+
+    private void UpdateSeasonVisibility()
+    {
+        // Ensure we have references to the objects
+        if (winterObject == null || summerObject == null)
+        {
+            FindSeasonObjects();
+
+            // If still not found, try to find the AR object and search its hierarchy
+            GameObject arObject = GameObject.FindGameObjectWithTag("spawned"); // Replace with your AR object tag
+            if (arObject != null)
+            {
+                FindSeasonObjectsInHierarchy(arObject);
+            }
+        }
+
+        // Update visibility
+        if (winterObject != null) winterObject.SetActive(winterToggle.isOn);
+        if (summerObject != null) summerObject.SetActive(summerToggle.isOn);
+    }
+
+    private void UpdateToggleColors()
+    {
+        UpdateToggleColor(winterBackground, winterToggle.isOn);
+        UpdateToggleColor(summerBackground, summerToggle.isOn);
+    }
+
+    void UpdateToggleColor(Image toggleBackground, bool enabled)
+    {
+        if (toggleBackground == null) return;
+        toggleBackground.color = enabled ? onColor : offColor;
+    }
+}
