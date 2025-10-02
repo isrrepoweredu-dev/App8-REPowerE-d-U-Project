@@ -7,6 +7,13 @@ TagManager:
   - bi
   - direc
   - spawned
+  - tower
+  - house
+  - charger
+  - car
+  - powerwall
+  - solar
+  - energyligs
   layers:
   - Default
   - TransparentFX

@@ -11,6 +11,10 @@ public class arrowstoggle : MonoBehaviour
     public Toggle summerToggle;
     public Image summerBackground;
 
+    public Toggle solarToggle;
+    public Image solarBackground;
+
+
     [Header("Colors")]
     public Color onColor = Color.green;
     public Color offColor = Color.red;
@@ -18,19 +22,24 @@ public class arrowstoggle : MonoBehaviour
     // References to the seasonal objects
     private GameObject winterObject;
     private GameObject summerObject;
+    private GameObject solarObject;
 
     void Start()
     {
         // Initialize toggles to off state
         if (winterToggle) winterToggle.SetIsOnWithoutNotify(false);
         if (summerToggle) summerToggle.SetIsOnWithoutNotify(false);
+        if (solarToggle) summerToggle.SetIsOnWithoutNotify(false);
 
         UpdateToggleColor(winterBackground, false);
         UpdateToggleColor(summerBackground, false);
+        UpdateToggleColor(solarBackground, false);
+
 
         // Add listeners
         if (winterToggle) winterToggle.onValueChanged.AddListener(OnWinterToggleChanged);
         if (summerToggle) summerToggle.onValueChanged.AddListener(OnSummerToggleChanged);
+        if (solarToggle) solarToggle.onValueChanged.AddListener(OnSolarToggleChanged);
 
         // Try to find the objects at start (they might not exist yet)
         FindSeasonObjects();
@@ -51,6 +60,7 @@ public class arrowstoggle : MonoBehaviour
         // Try to find by tag (will only find active objects)
         winterObject = GameObject.FindGameObjectWithTag("direc");
         summerObject = GameObject.FindGameObjectWithTag("bi");
+        solarObject = GameObject.FindGameObjectWithTag("solar");
     }
 
     private void FindSeasonObjectsInHierarchy(GameObject parent)
@@ -65,6 +75,10 @@ public class arrowstoggle : MonoBehaviour
             else if (child.CompareTag("bi"))
             {
                 summerObject = child.gameObject;
+            }
+            else if (child.CompareTag("solar"))
+            {
+                solarObject = child.gameObject;
             }
 
             // Recursively search deeper children
@@ -82,6 +96,11 @@ public class arrowstoggle : MonoBehaviour
             summerToggle.isOn = false;
         }
 
+        if (isOn && solarToggle.isOn)
+        {
+            solarToggle.isOn = false;
+        }
+
         UpdateSeasonVisibility();
         UpdateToggleColors();
     }
@@ -93,6 +112,27 @@ public class arrowstoggle : MonoBehaviour
             winterToggle.isOn = false;
         }
 
+        if (isOn && solarToggle.isOn)
+        {
+            solarToggle.isOn = false;
+        }
+
+        UpdateSeasonVisibility();
+        UpdateToggleColors();
+    }
+
+    public void OnSolarToggleChanged(bool isOn)
+    {
+        if (isOn && winterToggle.isOn)
+        {
+            winterToggle.isOn = false;
+        }
+
+        if (isOn && summerToggle.isOn)
+        {
+            summerToggle.isOn = false;
+        }
+
         UpdateSeasonVisibility();
         UpdateToggleColors();
     }
@@ -100,7 +140,7 @@ public class arrowstoggle : MonoBehaviour
     private void UpdateSeasonVisibility()
     {
         // Ensure we have references to the objects
-        if (winterObject == null || summerObject == null)
+        if (winterObject == null || summerObject == null ||solarObject == null)
         {
             FindSeasonObjects();
 
@@ -115,12 +155,14 @@ public class arrowstoggle : MonoBehaviour
         // Update visibility
         if (winterObject != null) winterObject.SetActive(winterToggle.isOn);
         if (summerObject != null) summerObject.SetActive(summerToggle.isOn);
+        if (solarObject != null) solarObject.SetActive(solarToggle.isOn);
     }
 
     private void UpdateToggleColors()
     {
         UpdateToggleColor(winterBackground, winterToggle.isOn);
         UpdateToggleColor(summerBackground, summerToggle.isOn);
+        UpdateToggleColor(solarBackground, solarToggle.isOn);
     }
 
     void UpdateToggleColor(Image toggleBackground, bool enabled)
