@@ -174,11 +174,50 @@ public class DialogueManager : MonoBehaviour
             UnlightHeatpump("powerwall", powerwallDefaultMat);
             bidirectional.SetActive(true);
             unidirectional.SetActive(true);
+
+            toggler.SetActive(true);  // Make the toggler object active
+            if (imagesToDisplay.Length > 0)
+            {
+                imagesToDisplay[0].gameObject.SetActive(true);  // Show the first image
+            }
         }
+
 
         if (index == 9)
         {
+            toggler.SetActive(true);  // Make the toggler object active
+            if (imagesToDisplay.Length > 0)
+            {
+                imagesToDisplay[1].gameObject.SetActive(true);  // Show the first image
+            }
             solar.SetActive(true);
+        }
+
+
+        if (index == 12)
+        {
+            toggler.SetActive(true);  // Make the toggler object active
+            if (imagesToDisplay.Length > 0)
+            {
+                imagesToDisplay[2].gameObject.SetActive(true);  // Show the first image
+            }
+
+            HighlightHeatpump("charger");
+           
+        }
+
+
+        if (index == 15)
+        {
+            toggler.SetActive(true);  // Make the toggler object active
+            if (imagesToDisplay.Length > 0)
+            {
+                imagesToDisplay[3].gameObject.SetActive(true);  // Show the first image
+            }
+
+            UnlightHeatpump("charger", chargerDefaultMat);
+            HighlightHeatpump("powerwall");
+
         }
 
         // Start the typewriter effect
@@ -314,6 +353,20 @@ public class DialogueManager : MonoBehaviour
                 // Add functionality for dialogue 4 here
                 Debug.Log("Dialogue 4 displayed");
                 break;
+            case 8:
+                toggler.SetActive(false);
+                break;
+            case 11:
+                toggler.SetActive(false);
+                break;
+            case 14:
+                toggler.SetActive(false);
+                break;
+            case 18:
+                UnlightHeatpump("powerwall", powerwallDefaultMat);
+                toggler.SetActive(false);
+                break;
+
         }
     }
 
