@@ -23,6 +23,7 @@ public class DialogueManager : MonoBehaviour
     public Material carDefaultMat;
     public Material chargerDefaultMat;
     public Material powerwallDefaultMat;
+    public Material switcherDefaultMat;
     public Material highlightMaterial;
 
     [Header("Typewriter Effect")]
@@ -45,7 +46,8 @@ public class DialogueManager : MonoBehaviour
     private GameObject charger;
     private GameObject powerwall;
     private GameObject energyligs;
-   
+    private GameObject switcher;
+
 
     void Start()
     {
@@ -156,6 +158,7 @@ public class DialogueManager : MonoBehaviour
             HighlightHeatpump("car");
             HighlightHeatpump("powerwall");
             HighlightHeatpump("charger");
+            HighlightHeatpump("switch");
             
             GameObject arObject = GameObject.FindGameObjectWithTag("spawned"); // Replace with your AR object tag
 
@@ -172,6 +175,7 @@ public class DialogueManager : MonoBehaviour
             UnlightHeatpump("charger", chargerDefaultMat);
             UnlightHeatpump("tower", towerDefaultMat);
             UnlightHeatpump("powerwall", powerwallDefaultMat);
+            UnlightHeatpump("switch", switcherDefaultMat);
             bidirectional.SetActive(true);
             unidirectional.SetActive(true);
 

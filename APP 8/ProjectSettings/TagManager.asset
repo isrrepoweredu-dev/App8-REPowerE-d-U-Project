@@ -15,6 +15,7 @@ TagManager:
   - solar
   - energyligs
   - toggler
+  - switch
   layers:
   - Default
   - TransparentFX
