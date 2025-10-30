@@ -4303,6 +4303,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8446615135959573595, guid: 54cb5b2c1b94b8a4aa8f7829c900f78c, type: 3}
+      propertyPath: m_text
+      value: Energy Meter
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
