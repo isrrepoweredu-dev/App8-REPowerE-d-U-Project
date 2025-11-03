@@ -148,7 +148,7 @@ public class DialogueManager : MonoBehaviour
         // Disable next button while typing
         if (nextButton != null)
         {
-            nextButton.interactable = false;
+            //nextButton.interactable = false;
         }
 
         if (index == 2)

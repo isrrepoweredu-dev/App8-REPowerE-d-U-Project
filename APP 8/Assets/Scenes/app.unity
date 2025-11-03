@@ -3575,7 +3575,7 @@ MonoBehaviour:
   solar: {fileID: 2091673920}
   towerDefaultMat: {fileID: 8007011736908305094, guid: c9a8362efb3d4fb4e847cc547650532c, type: 3}
   houseDefaultMat: {fileID: 2100000, guid: 5697cf6f16b627842b6b76aaeac62e11, type: 2}
-  carDefaultMat: {fileID: -2317110199934127957, guid: 8f55308e33c524c41953c66052398cbd, type: 3}
+  carDefaultMat: {fileID: 8251425780607566429, guid: f2b74a9072b5d164ca8cbeb8ec0d8ee2, type: 3}
   chargerDefaultMat: {fileID: 3812341788628265081, guid: 1b0349420cbf0604baf3fc9624a4258e, type: 3}
   powerwallDefaultMat: {fileID: -1297869518082289475, guid: d68e5aacaf438bd46a0dddeef8b7873a, type: 3}
   switcherDefaultMat: {fileID: -3159629204805226381, guid: e1f2cf3288ae9ba4fab0da000f916d3a, type: 3}
