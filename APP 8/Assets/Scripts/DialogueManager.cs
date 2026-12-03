@@ -1,4 +1,4 @@
-using System.Collections;
+﻿using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -15,7 +15,10 @@ public class DialogueManager : MonoBehaviour
     public GameObject bidirectional;
     public GameObject unidirectional;
     public GameObject solar;
-
+    public TextMeshProUGUI housemanipulation;
+    public TextMeshProUGUI unidirecional;
+    public TextMeshProUGUI bidirecional;
+    public TextMeshProUGUI solardirecional;
 
     [Header("Materials")]
     public Material towerDefaultMat;
@@ -30,6 +33,21 @@ public class DialogueManager : MonoBehaviour
     public float typingSpeed = 0.05f; // Time between characters
 
     [Header("Dialogue Content")]
+    [TextArea(3, 10)]
+    public string[] dialogues_EN;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_PT;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_ES;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_DE;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_SK;
+
     [TextArea(3, 10)]
     public string[] dialogues; // Set this in the Inspector
 
@@ -55,10 +73,62 @@ public class DialogueManager : MonoBehaviour
         if (nextButton != null)
         {
             nextButton.onClick.AddListener(NextDialogue);
+            switch (LanguageSwap.Current)
+            {
+                case "PT": nextButtonText.text = "Seguinte"; break;
+                case "ES": nextButtonText.text = "Siguiente"; break;
+                case "DE": nextButtonText.text = "Weiter"; break;
+                case "SK": nextButtonText.text = "Ďalej"; break;
+                default: nextButtonText.text = "Next"; break;
+            }
         }
-
+        switch (LanguageSwap.Current)
+        {
+            case "PT": housemanipulation.text = "Manipulação da Casa"; break;
+            case "ES": housemanipulation.text = "Alternar manipulación del modelo"; break;
+            case "DE": housemanipulation.text = "Steuerung umschalten"; break;
+            case "SK": housemanipulation.text = "Manipulácia s modelom"; break;
+            default: housemanipulation.text = "Model Manipulation Toggle"; break;
+        }
+        switch (LanguageSwap.Current)
+        {
+            case "PT": unidirecional.text = ""; break;
+            case "ES": unidirecional.text = "Unidireccional"; break;
+            case "DE": unidirecional.text = "Unidirektional"; break;
+            case "SK": unidirecional.text = "Jednosmerný"; break;
+            default: unidirecional.text = "Unidirectional"; break;
+        }
+        switch (LanguageSwap.Current)
+        {
+            case "PT": bidirecional.text = ""; break;
+            case "ES": bidirecional.text = "Bidireccional"; break;
+            case "DE": bidirecional.text = "Bidirektional"; break;
+            case "SK": bidirecional.text = "Obojsmerný"; break;
+            default: bidirecional.text = "Bidirectional"; break;
+        }
+        switch (LanguageSwap.Current)
+        {
+            case "PT": solardirecional.text = ""; break;
+            case "ES": solardirecional.text = "Carga Solar"; break;
+            case "DE": solardirecional.text = "Solarladung"; break;
+            case "SK": solardirecional.text = "Solárne nabíjanie"; break;
+            default: solardirecional.text = "Solar Charging"; break;
+        }
+        ApplyLanguage();
         // Start with the first dialogue
         StartDialogue();
+    }
+
+    private void ApplyLanguage()
+    {
+        switch (LanguageSwap.Current)
+        {
+            case "PT": dialogues = dialogues_PT; break;
+            case "ES": dialogues = dialogues_ES; break;
+            case "DE": dialogues = dialogues_DE; break;
+            case "SK": dialogues = dialogues_SK; break;
+            default: dialogues = dialogues_EN; break;
+        }
     }
 
     public void StartDialogue()

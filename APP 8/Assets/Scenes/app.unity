@@ -578,7 +578,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchorMax.y
@@ -586,7 +586,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchorMin.x
-      value: 0
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchorMin.y
@@ -602,15 +602,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.8927776
+      value: 0.78759056
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.8927776
+      value: 0.78759056
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.8927776
+      value: 0.78759056
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_LocalPosition.x
@@ -642,11 +642,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 479
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -493
+      value: -495.57
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -659,6 +659,14 @@ PrefabInstance:
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5914782865416606947, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_fontSize
+      value: 22
+      objectReference: {fileID: 0}
+    - target: {fileID: 5914782865416606947, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 6858189054161051213, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_Name
@@ -786,6 +794,81 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 461402983}
+  m_CullTransparentMesh: 1
+--- !u!1 &481914046
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 481914047}
+  - component: {fileID: 481914049}
+  - component: {fileID: 481914048}
+  m_Layer: 5
+  m_Name: Panel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &481914047
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 481914046}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1865044984}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 128.66782, y: -9.999998}
+  m_SizeDelta: {x: 266.0603, y: 28.0536}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &481914048
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 481914046}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.6039216}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 538d74e6d602e9d4a953ae8fcd839da5, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &481914049
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 481914046}
   m_CullTransparentMesh: 1
 --- !u!1 &535260538
 GameObject:
@@ -2151,8 +2234,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 13.6
-  m_fontSizeBase: 13.6
+  m_fontSize: 10
+  m_fontSizeBase: 10
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2225,6 +2308,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1776337165}
+  - {fileID: 1865044984}
   - {fileID: 1949000562}
   - {fileID: 2091673922}
   - {fileID: 1908028929}
@@ -2300,6 +2384,81 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
+--- !u!1 &1284456375
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1284456376}
+  - component: {fileID: 1284456378}
+  - component: {fileID: 1284456377}
+  m_Layer: 5
+  m_Name: Checkmark
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1284456376
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1284456375}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1683565399}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 20, y: 20}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1284456377
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1284456375}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1284456378
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1284456375}
+  m_CullTransparentMesh: 1
 --- !u!1 &1347590957
 GameObject:
   m_ObjectHideFlags: 0
@@ -2514,7 +2673,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 845.06226, y: -204.80121}
+  m_AnchoredPosition: {x: 737, y: -204.80121}
   m_SizeDelta: {x: 204.174, y: 183.5164}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1410800540
@@ -3026,6 +3185,82 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!1 &1683565398
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1683565399}
+  - component: {fileID: 1683565401}
+  - component: {fileID: 1683565400}
+  m_Layer: 5
+  m_Name: Background
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1683565399
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1683565398}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1284456376}
+  m_Father: {fileID: 1865044984}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 30.9169, y: -10}
+  m_SizeDelta: {x: 61.8339, y: 20}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1683565400
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1683565398}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: abf341c7ba154ff479e0fd76d522bd20, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1683565401
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1683565398}
+  m_CullTransparentMesh: 1
 --- !u!1 &1719798987
 GameObject:
   m_ObjectHideFlags: 0
@@ -3423,7 +3658,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -306, y: 249}
+  m_AnchoredPosition: {x: -249, y: 250}
   m_SizeDelta: {x: 256.5465, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1777561967
@@ -3573,6 +3808,10 @@ MonoBehaviour:
   bidirectional: {fileID: 1908028928}
   unidirectional: {fileID: 1949000561}
   solar: {fileID: 2091673920}
+  housemanipulation: {fileID: 1150403233}
+  unidirecional: {fileID: 1765373981}
+  bidirecional: {fileID: 1347590959}
+  solardirecional: {fileID: 861176337}
   towerDefaultMat: {fileID: 8007011736908305094, guid: c9a8362efb3d4fb4e847cc547650532c, type: 3}
   houseDefaultMat: {fileID: 2100000, guid: 5697cf6f16b627842b6b76aaeac62e11, type: 2}
   carDefaultMat: {fileID: 8251425780607566429, guid: f2b74a9072b5d164ca8cbeb8ec0d8ee2, type: 3}
@@ -3581,6 +3820,336 @@ MonoBehaviour:
   switcherDefaultMat: {fileID: -3159629204805226381, guid: e1f2cf3288ae9ba4fab0da000f916d3a, type: 3}
   highlightMaterial: {fileID: 2100000, guid: 4bc3d6f8141e08e41992993827973755, type: 2}
   typingSpeed: 0.000001
+  dialogues_EN:
+  - First, look for flat surfaces on your room, and wait for green surfaces to load
+    and show up on the screen. You can then tap in which surface you want to display
+    the experience.
+  - You can move, rotate and scale the model using touch gestures. When you're satisfied,
+    tap the Model Manipulation toggle to disable movement and lock the system in
+    place. You can turn manipulation back on later to reposition the model.
+  - This application allows users to explore and understand electric vehicle (EV)
+    charging systems and residential battery storage, all while visualizing the energy
+    flows between the grid, house and vehicle in real-time.
+  - In this setup, electricity flows between the grid, the house and the electric
+    vehicle, depending on the selected charging mode. The system dynamically adjusts
+    based on energy demands and supply.
+  - "Now, let\u2019s explore the charging modes. There are two main modes for this
+    system: unidirectional and bidirectional charging. Tap to choose the mode you\u2019d
+    like to learn more about."
+  - "In Unidirectional Mode, electricity flows from the grid (or the house\u2019s
+    solar system) to the electric vehicle\u2019s battery. The energy only moves one
+    way \u2014 into the vehicle to charge it."
+  - Unidirectional is the standard charging method, where the vehicle simply stores
+    energy for later use. It's useful for regular charging needs and works efficiently
+    when energy from the grid or solar panels is available.
+  - In Bidirectional Mode, energy flows both ways. The electric vehicle can not only
+    receive energy but also return energy back to the grid or the house when necessary.
+  - "Bidirectional mode helps balance the grid\u2019s load, allows energy storage
+    during low-demand periods and provides backup power for the home or the grid
+    during outages. It\u2019s especially beneficial for homeowners with smart energy
+    management systems."
+  - "Next, let\u2019s look at how solar energy can integrate with the system. When
+    the sun is shining, the solar panels on the roof generate power that can be used
+    to charge the electric vehicle\u2019s battery."
+  - In this Solar Battery Mode, electricity is generated by the solar panels and
+    used to power the EV directly. This reduces reliance on the grid and helps homeowners
+    use their renewable energy efficiently.
+  - This system ensures that the vehicle is charged with clean, sustainable energy,
+    lowering both energy costs and environmental impact.
+  - Now that you've learned about the charging modes, it's time to look at proper
+    inspection and maintenance of the EV charger. Key inspection areas include the
+    plug, cable, and charging port.
+  - "Routine maintenance involves checking the cables for wear and tear, ensuring
+    the charging port is free of dirt and debris, and testing the system\u2019s functionality
+    using a certified tester."
+  - "It\u2019s essential to regularly clean the charger\u2019s connectors, check
+    for any exposed wiring, and make sure the device is securely installed to prevent
+    accidents."
+  - The battery housing should be inspected for any cracks, damage or signs of wear.
+    The battery should be securely mounted and free from moisture or corrosion. Any
+    visible issues should be addressed immediately by a professional.
+  - The inverter connections should be checked for any loose or frayed wires. All
+    wiring should be secure, with no exposed cables. This ensures proper energy flow
+    between the battery, EV charger and the home.
+  - The ventilation vents on the battery should be clear of dirt and debris. Proper
+    airflow is essential for keeping the battery cool and operating efficiently.
+    The vents should be cleaned when necessary to avoid overheating.
+  - If any unusual noises, smells, or error messages are noticed, a professional
+    technician should be contacted for servicing. Internal repairs should not be
+    attempted to ensure safety and system integrity.
+  dialogues_PT:
+  - "Primeiro, procura por superf\xEDcies planas no teu quarto e aguarda que superf\xEDcies
+    verdes carreguem e apare\xE7am no ecr\xE3. Depois, podes tocar numa dessas superf\xEDcies
+    onde queres apresentar a experi\xEAncia."
+  - "Podes mover, rodar e redimensionar o modelo utilizando a tua m\xE3o. Quando
+    estiveres satisfeito, toca no bot\xE3o \u201CManipula\xE7\xE3o do Modelo\u201D
+    para desativar o movimento e fixar o sistema no lugar. Podes reativar a manipula\xE7\xE3o
+    mais tarde para reposicionar o modelo."
+  - "Esta aplica\xE7\xE3o permite aos utilizadores explorar e compreender os sistemas
+    de carregamento de ve\xEDculos el\xE9tricos (VE) e o armazenamento de energia
+    em baterias residenciais, ao mesmo tempo que visualizam, em tempo real, os fluxos
+    de energia entre a rede, a casa e o ve\xEDculo."
+  - "Neste sistema, a eletricidade circula entre a rede, a casa e o ve\xEDculo el\xE9trico,
+    consoante o modo de carregamento selecionado. O sistema ajusta-se dinamicamente
+    com base na procura e na oferta de energia."
+  - 'Agora, vamos explorar os modos de carregamento. Este sistema possui dois modos
+    principais: carregamento unidirecional e bidirecional. Toca para escolher o modo
+    sobre o qual gostarias de saber mais.'
+  - "No Modo Unidirecional, a eletricidade flui da rede (ou do sistema solar da casa)
+    para a bateria do ve\xEDculo el\xE9trico. A energia move-se apenas numa dire\xE7\xE3o
+    \u2014 para o interior do ve\xEDculo, para o carregar."
+  - "Unidirecional \xE9 o m\xE9todo de carregamento padr\xE3o, em que o ve\xEDculo
+    simplesmente armazena energia para utiliza\xE7\xE3o futura. \xC9 \xFAtil para
+    necessidades de carregamento regulares e funciona de forma eficiente quando h\xE1
+    energia dispon\xEDvel da rede ou dos pain\xE9is solares."
+  - "No Modo Bidirecional, a energia flui em ambas as dire\xE7\xF5es. O ve\xEDculo
+    el\xE9trico pode n\xE3o s\xF3 receber energia, como tamb\xE9m devolver energia
+    \xE0 rede ou \xE0 casa, quando necess\xE1rio."
+  - "O modo bidirecional ajuda a equilibrar a carga da rede, permite o armazenamento
+    de energia durante per\xEDodos de baixa procura e fornece energia de reserva
+    para a casa ou para a rede durante falhas de fornecimento. \xC9 especialmente
+    ben\xE9fico para propriet\xE1rios com sistemas inteligentes de gest\xE3o de energia."
+  - "De seguida, vejamos como a energia solar pode ser integrada no sistema. Quando
+    o sol brilha, os pain\xE9is solares no telhado geram eletricidade que pode ser
+    utilizada para carregar a bateria do ve\xEDculo el\xE9trico."
+  - "Neste Modo de Bateria Solar, a eletricidade \xE9 gerada pelos pain\xE9is solares
+    e utilizada para alimentar diretamente o ve\xEDculo el\xE9trico. Isto reduz a
+    depend\xEAncia da rede e ajuda os propriet\xE1rios a utilizarem de forma eficiente
+    a sua energia renov\xE1vel."
+  - "Este sistema garante que o ve\xEDculo \xE9 carregado com energia limpa e sustent\xE1vel,
+    reduzindo tanto os custos energ\xE9ticos como o impacto ambiental."
+  - "Agora que j\xE1 aprendeste sobre os modos de carregamento, \xE9 altura de veres
+    como inspecionar e manter corretamente o carregador do ve\xEDculo el\xE9trico.
+    As principais \xE1reas de inspe\xE7\xE3o incluem a ficha, o cabo e a porta de
+    carregamento."
+  - "A manuten\xE7\xE3o de rotina envolve a verifica\xE7\xE3o dos cabos quanto a
+    sinais de desgaste, a garantia de que a porta de carregamento est\xE1 livre de
+    sujidade e detritos, e o teste da funcionalidade do sistema utilizando um testador
+    certificado."
+  - "\xC9 essencial limpar regularmente os conectores do carregador, verificar se
+    h\xE1 fios expostos e garantir que o dispositivo est\xE1 devidamente instalado
+    para evitar acidentes."
+  - "A estrutura da bateria deve ser inspecionada para detetar quaisquer fissuras,
+    danos ou sinais de desgaste. A bateria deve estar firmemente fixada e livre de
+    humidade ou corros\xE3o. Qualquer anomalia vis\xEDvel deve ser resolvida de imediato
+    por um profissional."
+  - "As liga\xE7\xF5es do inversor devem ser verificadas quanto a fios soltos ou
+    desgastados. Toda a cablagem deve estar segura, sem cabos expostos. Isto garante
+    um fluxo de energia adequado entre a bateria, o carregador do ve\xEDculo el\xE9trico
+    e a habita\xE7\xE3o."
+  - "As grelhas de ventila\xE7\xE3o da bateria devem estar livres de sujidade e detritos.
+    Uma circula\xE7\xE3o de ar adequada \xE9 essencial para manter a bateria fresca
+    e a funcionar de forma eficiente. As grelhas devem ser limpas sempre que necess\xE1rio
+    para evitar sobreaquecimento."
+  - "Se forem detetados ru\xEDdos, odores ou mensagens de erro invulgares, deve contactar-se
+    um t\xE9cnico profissional para proceder \xE0 assist\xEAncia. N\xE3o se devem
+    tentar repara\xE7\xF5es internas, de forma a garantir a seguran\xE7a e a integridade
+    do sistema."
+  dialogues_ES:
+  - "En primer lugar, busca superficies planas en tu habitaci\xF3n y espera a que
+    las superficies verdes se carguen y aparezcan en la pantalla. A continuaci\xF3n,
+    puedes tocar la superficie en la que deseas mostrar la experiencia."
+  - "Puede mover, girar y escalar el modelo utilizando gestos t\xE1ctiles. Cuando
+    est\xE9 satisfecho, pulse el bot\xF3n de manipulaci\xF3n del modelo para desactivar
+    el movimiento y bloquear el sistema en su posici\xF3n. Puede volver a activar
+    la manipulaci\xF3n m\xE1s tarde para cambiar la posici\xF3n del modelo."
+  - "Esta aplicaci\xF3n permite a los usuarios explorar y comprender los sistemas
+    de recarga de veh\xEDculos el\xE9ctricos (VE) y el almacenamiento residencial
+    en bater\xEDas, al tiempo que visualizan los flujos de energ\xEDa entre la red
+    el\xE9ctrica, la vivienda y el veh\xEDculo en tiempo real."
+  - "En esta configuraci\xF3n, la electricidad fluye entre la red, la vivienda y
+    el veh\xEDculo el\xE9ctrico, dependiendo del modo de carga seleccionado. El sistema
+    se ajusta din\xE1micamente en funci\xF3n de la demanda y el suministro de energ\xEDa."
+  - "Ahora, exploremos los modos de carga. Hay dos modos principales para este sistema:
+    carga unidireccional y bidireccional. Toque para elegir el modo sobre el que
+    desea obtener m\xE1s informaci\xF3n."
+  - "En el Modo Unidireccional, la electricidad fluye desde la red (o el sistema
+    solar de la casa) hacia la bater\xEDa del veh\xEDculo el\xE9ctrico. La energ\xEDa
+    solo se mueve en una direcci\xF3n: hacia el veh\xEDculo para cargarlo."
+  - "El modo unidireccional es el m\xE9todo de carga est\xE1ndar, en el que el veh\xEDculo
+    simplemente almacena energ\xEDa para usarla m\xE1s tarde. Es \xFAtil para las
+    necesidades de carga habituales y funciona de manera eficiente cuando hay energ\xEDa
+    disponible de la red o de los paneles solares."
+  - "En el Modo Bidireccional, la energ\xEDa fluye en ambas direcciones. El veh\xEDculo
+    el\xE9ctrico no solo puede recibir energ\xEDa, sino tambi\xE9n devolverla a la
+    red o a la casa cuando sea necesario."
+  - "El modo bidireccional ayuda a equilibrar la carga de la red, permite almacenar
+    energ\xEDa durante los per\xEDodos de baja demanda y proporciona energ\xEDa de
+    respaldo para la casa o la red durante cortes de suministro. Es especialmente
+    beneficioso para los propietarios que cuentan con sistemas inteligentes de gesti\xF3n
+    de energ\xEDa."
+  - "A continuaci\xF3n, veamos c\xF3mo la energ\xEDa solar puede integrarse con el
+    sistema. Cuando brilla el sol, los paneles solares en el tejado generan electricidad
+    que puede utilizarse para cargar la bater\xEDa del veh\xEDculo el\xE9ctrico."
+  - "En este Modo de Bater\xEDa Solar, la electricidad es generada por los paneles
+    solares y utilizada para alimentar directamente el veh\xEDculo el\xE9ctrico.
+    Esto reduce la dependencia de la red y ayuda a los propietarios a usar su energ\xEDa
+    renovable de manera eficiente."
+  - "Este sistema garantiza que el veh\xEDculo se cargue con energ\xEDa limpia y
+    sostenible, reduciendo tanto los costos de energ\xEDa como el impacto ambiental."
+  - "Ahora que has aprendido sobre los modos de carga, es momento de revisar la inspecci\xF3n
+    y el mantenimiento adecuados del cargador de veh\xEDculo el\xE9ctrico. Las \xE1reas
+    clave de inspecci\xF3n incluyen el enchufe, el cable y el puerto de carga."
+  - "El mantenimiento rutinario implica revisar los cables para detectar desgaste,
+    asegurarse de que el puerto de carga est\xE9 libre de suciedad y residuos, y
+    comprobar la funcionalidad del sistema utilizando un comprobador certificado."
+  - "Es esencial limpiar regularmente los conectores del cargador, comprobar si hay
+    cables expuestos y asegurarse de que el dispositivo est\xE9 instalado de forma
+    segura para prevenir accidentes."
+  - "La carcasa de la bater\xEDa debe inspeccionarse para detectar grietas, da\xF1os
+    o signos de desgaste. La bater\xEDa debe estar firmemente montada y libre de
+    humedad o corrosi\xF3n. Cualquier problema visible debe ser atendido de inmediato
+    por un profesional."
+  - "Las conexiones del inversor deben revisarse para detectar cables sueltos o desgastados.
+    Todo el cableado debe estar seguro, sin cables expuestos. Esto garantiza un flujo
+    adecuado de energ\xEDa entre la bater\xEDa, el cargador del veh\xEDculo el\xE9ctrico
+    y la vivienda."
+  - "Las rejillas de ventilaci\xF3n de la bater\xEDa deben estar libres de suciedad
+    y residuos. Un flujo de aire adecuado es esencial para mantener la bater\xEDa
+    fr\xEDa y funcionando de manera eficiente. Las rejillas deben limpiarse cuando
+    sea necesario para evitar el sobrecalentamiento."
+  - "Si se detectan ruidos, olores o mensajes de error inusuales, se debe contactar
+    a un t\xE9cnico profesional para el mantenimiento. No se deben intentar reparaciones
+    internas para garantizar la seguridad y la integridad del sistema."
+  dialogues_DE:
+  - "Suchen Sie zun\xE4chst nach ebenen Fl\xE4chen in Ihrem Raum. Warten Sie, bis
+    gr\xFCne Fl\xE4chen geladen werden und auf dem Bildschirm erscheinen. Tippen
+    Sie anschlie\xDFend auf die Fl\xE4che, auf der das AR-Modell angezeigt werden
+    soll."
+  - "Sie k\xF6nnen das Modell mit Touch-Gesten bewegen, drehen und skalieren. Wenn
+    Sie zufrieden sind, tippen Sie auf den Umschalter f\xFCr die Modellmanipulation,
+    um die Bewegung zu deaktivieren und das System zu fixieren. Sie k\xF6nnen die
+    Manipulation sp\xE4ter wieder aktivieren, um das Modell neu zu positionieren."
+  - "Diese Anwendung erm\xF6glicht es Nutzenden, Ladestationen f\xFCr Elektrofahrzeuge
+    (EV) und h\xE4usliche Batteriespeicher zu erkunden und dabei die Energiefl\xFCsse
+    zwischen Stromnetz, Haus und Fahrzeug in Echtzeit zu beobachten."
+  - "In diesem Setup flie\xDFt der Strom je nach gew\xE4hltem Lademodus zwischen
+    dem Stromnetz, dem Haus und dem Elektrofahrzeug. Das System passt sich dynamisch
+    an den Energiebedarf und die verf\xFCgbare Energie an."
+  - "Schauen wir uns nun die Lademodi an. F\xFCr dieses System gibt es zwei Hauptmodi:
+    unidirektionales Laden und bidirektionales Laden. Tippen Sie, um den Modus auszuw\xE4hlen,
+    \xFCber den Sie mehr erfahren m\xF6chten."
+  - "Im unidirektionalen Modus flie\xDFt der Strom vom Netz (oder vom Solarsystem
+    des Hauses) zur Batterie des Elektrofahrzeugs. Die Energie bewegt sich nur in
+    eine Richtung \u2013 in das Fahrzeug, um es aufzuladen."
+  - "Unidirektional ist die Standard-Lademethode, bei der das Fahrzeug Energie f\xFCr
+    den sp\xE4teren Gebrauch speichert. Sie ist n\xFCtzlich f\xFCr den regelm\xE4\xDFigen
+    Ladevorgang und arbeitet effizient, wenn Energie aus dem Netz oder von Solarmodulen
+    verf\xFCgbar ist."
+  - "Im bidirektionalen Modus flie\xDFt die Energie in beide Richtungen. Das Elektrofahrzeug
+    kann nicht nur Energie aufnehmen, sondern bei Bedarf auch wieder ins Netz oder
+    ins Haus zur\xFCckgeben."
+  - "Der bidirektionale Modus hilft, die Netzlast auszugleichen, erm\xF6glicht Energiespeicherung
+    w\xE4hrend Zeiten geringer Nachfrage und liefert Backup-Strom f\xFCr Haus oder
+    Netz bei Ausf\xE4llen. Besonders vorteilhaft ist dies f\xFCr Haushalte mit intelligentem
+    Energiemanagement."
+  - "Als N\xE4chstes betrachten wir, wie Solarenergie in das System integriert werden
+    kann. Bei Sonnenschein erzeugen die Solarmodule auf dem Dach Strom, der direkt
+    zum Laden der Batterie des Elektrofahrzeugs genutzt werden kann."
+  - "Im Solar-Batterie-Modus wird der von den Solarmodulen erzeugte Strom direkt
+    zum Laden des E-Autos verwendet. Dies reduziert die Abh\xE4ngigkeit vom Netz
+    und erm\xF6glicht es Hausbesitzern, ihre erneuerbare Energie effizient zu nutzen."
+  - "Dieses System sorgt daf\xFCr, dass das Fahrzeug mit sauberer, nachhaltiger Energie
+    geladen wird, wodurch sowohl Energiekosten als auch Umweltbelastung gesenkt werden."
+  - "Nachdem Sie die Lademodi kennengelernt haben, betrachten wir nun die Inspektion
+    und Wartung des E-Auto-Ladeger\xE4ts. Wichtige Pr\xFCfbereiche sind der Stecker,
+    das Kabel und der Ladeanschluss."
+  - "Routinewartung umfasst die \xDCberpr\xFCfung der Kabel auf Verschlei\xDF, die
+    Reinigung des Ladeanschlusses von Schmutz und Ablagerungen sowie die Funktionspr\xFCfung
+    des Systems mit einem zertifizierten Pr\xFCfer."
+  - "Es ist wichtig, die Anschl\xFCsse des Ladeger\xE4ts regelm\xE4\xDFig zu reinigen,
+    auf freiliegende Leitungen zu achten und sicherzustellen, dass das Ger\xE4t fest
+    installiert ist, um Unf\xE4lle zu vermeiden."
+  - "Das Batteriefach sollte auf Risse, Besch\xE4digungen oder Abnutzungsspuren \xFCberpr\xFCft
+    werden. Die Batterie muss sicher montiert und frei von Feuchtigkeit oder Korrosion
+    sein. Sichtbare Probleme sollten umgehend von einem Fachmann behoben werden."
+  - "Die Wechselrichterverbindungen sollten auf lockere oder besch\xE4digte Leitungen
+    gepr\xFCft werden. Alle Kabel m\xFCssen sicher befestigt und frei von freiliegenden
+    Leitungen sein. Dies gew\xE4hrleistet den ordnungsgem\xE4\xDFen Energiefluss
+    zwischen Batterie, Ladeger\xE4t und Haus."
+  - "Die L\xFCftungsschlitze der Batterie m\xFCssen frei von Schmutz und Ablagerungen
+    sein. Eine gute Luftzirkulation ist entscheidend, um die Batterie k\xFChl zu
+    halten und effizient zu betreiben. Die Schlitze sollten bei Bedarf gereinigt
+    werden, um \xDCberhitzung zu vermeiden."
+  - "Wenn ungew\xF6hnliche Ger\xE4usche, Ger\xFCche oder Fehlermeldungen auftreten,
+    sollte ein professioneller Techniker zur Wartung hinzugezogen werden. Interne
+    Reparaturen d\xFCrfen nicht selbst durchgef\xFChrt werden, um Sicherheit und
+    Systemintegrit\xE4t zu gew\xE4hrleisten."
+  dialogues_SK:
+  - "Najsk\xF4r vyh\u013Eadajte rovn\xE9 plochy v miestnosti a po\u010Dkajte, k\xFDm
+    sa na obrazovke na\u010D\xEDtaj\xFA a zobrazia zelen\xE9 plochy. Potom dotykom
+    ozna\u010Dte povrch, na ktorom chcete zobrazi\u0165 realitu."
+  - "Model m\xF4\u017Eete pres\xFAva\u0165, ot\xE1\u010Da\u0165 a \u0161k\xE1lova\u0165
+    pomocou dotykov\xFDch gest. Po dokon\u010Den\xED \xFAprav, kliknite na prep\xEDna\u010D
+    \u201CManipul\xE1cia s modelom\u201D, \u010D\xEDm deaktivujete pohyb a uzamknete
+    syst\xE9m na mieste. Manipul\xE1ciu m\xF4\u017Eete nesk\xF4r op\xE4\u0165 zapn\xFA\u0165
+    na pres\xFAvanie modelu."
+  - "T\xE1to aplik\xE1cia umo\u017E\u0148uje pou\u017E\xEDvate\u013Eom presk\xFAma\u0165
+    a pochopi\u0165 syst\xE9m nab\xEDjania elektrick\xFDch vozidiel (EV) a vyu\u017E\xEDvanie
+    dom\xE1cich bat\xE9riov\xFDch \xFAlo\u017E\xEDsk, a to s pomocou vizualiz\xE1cie
+    tokov energie medzi sie\u0165ou, domom a vozidlom v re\xE1lnom \u010Dase."
+  - "V tomto nastaven\xED pr\xFAdi elektrina medzi sie\u0165ou, domom a elektrick\xFDm
+    vozidlom v z\xE1vislosti od zvolen\xE9ho re\u017Eimu nab\xEDjania. Syst\xE9m
+    sa dynamicky prisp\xF4sobuje na z\xE1klade dopytu a ponuky energie."
+  - "Teraz si pozrime re\u017Eimy nab\xEDjania. Tento syst\xE9m m\xE1 dva hlavn\xE9
+    re\u017Eimy: jednosmern\xE9 a obojsmern\xE9 nab\xEDjanie. Dotykom vyberte re\u017Eim,
+    o ktorom sa chcete dozvedie\u0165 viac."
+  - "V jednosmernom re\u017Eime pr\xFAdi elektrina zo siete (alebo sol\xE1rneho syst\xE9mu
+    domu) do bat\xE9rie elektrick\xE9ho vozidla. Energia sa pohybuje len jedn\xFDm
+    smerom \u2013 do vozidla, aby sa jeho bat\xE9ria nabila."
+  - "Jednosmern\xE9 nab\xEDjanie je \u0161tandardn\xE1 met\xF3da nab\xEDjania, pri
+    ktorej sa energia uklad\xE1 vo vozidle na neskor\u0161ie pou\u017Eitie. Je u\u017Eito\u010Dn\xE9
+    pre be\u017En\xE9 potreby nab\xEDjania a funguje efekt\xEDvne, ke\u010F je k
+    dispoz\xEDcii energia zo siete alebo sol\xE1rnych panelov."
+  - "V obojsmernom re\u017Eime energia pr\xFAdi oboma smermi. Elektrick\xE9 vozidlo
+    m\xF4\u017Ee nielen prij\xEDma\u0165 energiu, ale v pr\xEDpade potreby ju aj
+    vr\xE1ti\u0165 sp\xE4\u0165 do siete alebo do domu."
+  - "Obojsmern\xFD re\u017Eim pom\xE1ha vyrovn\xE1va\u0165 za\u0165a\u017Eenie siete,
+    umo\u017E\u0148uje ukladanie energie v \u010Dase n\xEDzkeho dopytu a poskytuje
+    z\xE1lo\u017En\xFD zdroj energie pre dom\xE1cnos\u0165 alebo sie\u0165 po\u010Das
+    v\xFDpadkov. Je to obzvl\xE1\u0161\u0165 v\xFDhodn\xE9 pre majite\u013Eov domov
+    s inteligentn\xFDmi syst\xE9mami energetick\xE9ho mana\u017Ementu."
+  - "\u010Ealej sa pozrime na to, ako sa sol\xE1rna energia m\xF4\u017Ee integrova\u0165
+    do syst\xE9mu. Ke\u010F svieti slnko, sol\xE1rne panely na streche generuj\xFA
+    energiu, ktor\xFA je mo\u017En\xE9 pou\u017Ei\u0165 na nab\xEDjanie bat\xE9rie
+    elektrick\xE9ho vozidla."
+  - "V tomto Re\u017Eime sol\xE1rnej bat\xE9rie sa elektrina vyr\xE1ba sol\xE1rnymi
+    panelmi a pou\u017E\xEDva sa na priame nab\xEDjanie elektrick\xE9ho vozidla.
+    Zni\u017Euje sa z\xE1vislos\u0165 od elektrickej siete a majite\u013Eom domov
+    to pom\xE1ha efekt\xEDvne vyu\u017E\xEDva\u0165 energiu z obnovite\u013En\xFDch
+    zdrojov."
+  - "Tento syst\xE9m zabezpe\u010Duje, \u017Ee vozidlo sa nab\xEDja \u010Distou,
+    udr\u017Eate\u013Enou energiou, \u010D\xEDm sa zni\u017Euj\xFA n\xE1klady na
+    energie a rovnako aj negat\xEDvny vplyv na \u017Eivotn\xE9 prostredie."
+  - "Teraz, po obozn\xE1men\xED sa s re\u017Eimami nab\xEDjania, je \u010Das pozrie\u0165
+    sa na spr\xE1vnu kontrolu a \xFAdr\u017Ebu nab\xEDjacieho syst\xE9mu elektrick\xE9ho
+    vozidla. K\u013E\xFA\u010Dov\xE9 oblasti kontroly zah\u0155\u0148aj\xFA z\xE1str\u010Dku,
+    k\xE1bel a nab\xEDjac\xED port."
+  - "Be\u017En\xE1 \xFAdr\u017Eba zah\u0155\u0148a kontrolu opotrebenia k\xE1blov,
+    zabezpe\u010Denie, aby nab\xEDjac\xED port nebol zne\u010Disten\xFD a neboli
+    v \u0148om \u017Eiadny ne\u010Distoty, a testovanie funk\u010Dnosti syst\xE9mu
+    pomocou certifikovan\xE9ho testeru."
+  - "Z d\xF4vodu prevencie neh\xF4d je d\xF4le\u017Eit\xE9 pravidelne \u010Disti\u0165
+    konektory nab\xEDja\u010Dky, kontrolova\u0165, \u010Di nie s\xFA odkryt\xE9 \u017Eiadne
+    vodi\u010De, a uisti\u0165 sa, \u017Ee zariadenie je bezpe\u010Dne nain\u0161talovan\xE9."
+  - "Je potrebn\xE9 skontrolova\u0165 kryt bat\xE9rie, \u010Di nie je prasknut\xFD,
+    po\u0161koden\xFD alebo opotrebovan\xFD. Bat\xE9ria by mala by\u0165 bezpe\u010Dne
+    nain\u0161talovan\xE1 bez pr\xEDstupu vlhkosti a zn\xE1mok kor\xF3zie. Ak\xE9ko\u013Evek
+    vidite\u013En\xE9 probl\xE9my by mal okam\u017Eite rie\u0161i\u0165 odborn\xEDk."
+  - "Je potrebn\xE9 skontrolova\u0165 spoje v meni\u010Di, \u010Di nie s\xFA vodi\u010De
+    vo\u013En\xE9 alebo opotrebovan\xE9. V\u0161etky vodi\u010De by mali by\u0165
+    bezpe\u010Dne pripojen\xE9 a bez odkryt\xFDch k\xE1blov. T\xFDm sa zabezpe\u010Duje
+    spr\xE1vny tok energie medzi bat\xE9riou, nab\xEDja\u010Dkou elektrick\xE9ho
+    vozidla a dom\xE1cnos\u0165ou."
+  - "Ventila\u010Dn\xE9 otvory na bat\xE9rii by mali by\u0165 bez ne\u010Dist\xF4t
+    a \xFAlomkov. Spr\xE1vny prietok vzduchu je nevyhnutn\xFD na chladenie bat\xE9rie,
+    aby sa zabezpe\u010Dila jej efekt\xEDvna prev\xE1dzka. Ventila\u010Dn\xE9 otvory
+    by sa mali v pr\xEDpade potreby vy\u010Disti\u0165, aby sa zabr\xE1nilo prehriatiu
+    bat\xE9rie."
+  - "Ak zaznamen\xE1te ak\xE9ko\u013Evek nezvy\u010Dajn\xE9 zvuky, z\xE1pachy alebo
+    chybov\xE9 spr\xE1vy, kontaktujte odborn\xE9ho technika, aby vykonal servis.
+    Z bezpe\u010Dnostn\xFDch d\xF4vodov a pre zachovanie integrity syst\xE9mu by
+    ste sa nemali pok\xFA\u0161a\u0165 opravova\u0165 vn\xFAtorn\xE9 \u010Dasti zariadenia."
   dialogues:
   - First, look for flat surfaces on your room, and wait for green surfaces to load
     and show up on the screen. You can then tap in which surface you want to display
@@ -3746,6 +4315,355 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
+--- !u!1 &1865044983
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1865044984}
+  - component: {fileID: 1865044987}
+  - component: {fileID: 1865044986}
+  - component: {fileID: 1865044985}
+  m_Layer: 5
+  m_Name: Toggle (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1865044984
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1865044983}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.2019992, y: 2.4740748, z: 1.2019992}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 481914047}
+  - {fileID: 1683565399}
+  - {fileID: 1895848979}
+  m_Father: {fileID: 1242831002}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -249, y: 169}
+  m_SizeDelta: {x: 256.5465, y: 20}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1865044985
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1865044983}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7bde678a16999be4eb95747398ef0a5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioEN: {fileID: 8300000, guid: a488cc32ca34e8b43bed593d6569d08d, type: 3}
+  audioPT: {fileID: 8300000, guid: daef29c1409909b4785f3079935b877f, type: 3}
+  audioES: {fileID: 8300000, guid: d90232a9ce5b6a74aa25632a61875f53, type: 3}
+  audioDE: {fileID: 8300000, guid: 1e4f546a2f892374bb019af6e589f143, type: 3}
+  audioSK: {fileID: 8300000, guid: f8eceba94a95514448205501a7ffbda6, type: 3}
+  narratorButtonText: {fileID: 1895848980}
+--- !u!82 &1865044986
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1865044983}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &1865044987
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1865044983}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9085046f02f69544eb97fd06b6048fe2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 0
+  m_Colors:
+    m_NormalColor: {r: 1, g: 0.9104482, b: 0, a: 1}
+    m_HighlightedColor: {r: 0, g: 0.15657902, b: 1, a: 1}
+    m_PressedColor: {r: 1, g: 0, b: 0.78853893, a: 1}
+    m_SelectedColor: {r: 0, g: 1, b: 0.116413355, a: 1}
+    m_DisabledColor: {r: 1, g: 0, b: 0.0034427643, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 21300000, guid: f646b49cb6094e645b3e11db36b4707a, type: 3}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 1683565400}
+  toggleTransition: 1
+  graphic: {fileID: 1284456377}
+  m_Group: {fileID: 0}
+  onValueChanged:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1865044985}
+        m_TargetAssemblyTypeName: NarratorAudio, Assembly-CSharp
+        m_MethodName: ToggleNarration
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  m_IsOn: 1
+--- !u!1 &1895848978
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1895848979}
+  - component: {fileID: 1895848981}
+  - component: {fileID: 1895848980}
+  m_Layer: 5
+  m_Name: Label
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1895848979
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1895848978}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 0.76667, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1865044984}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 33.6, y: 0.10000038}
+  m_SizeDelta: {x: -66.834, y: -3}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1895848980
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1895848978}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: Play Narrator Explanation
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 10
+  m_fontSizeBase: 10
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_enableWordWrapping: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 1
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1895848981
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1895848978}
+  m_CullTransparentMesh: 1
 --- !u!1 &1908028928
 GameObject:
   m_ObjectHideFlags: 0
@@ -3782,7 +4700,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 790.04004, y: -54.000015}
+  m_AnchoredPosition: {x: 685.04004, y: -54.000015}
   m_SizeDelta: {x: 62.018127, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1908028930
@@ -3869,7 +4787,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 898, y: -54}
+  m_AnchoredPosition: {x: 793, y: -54}
   m_SizeDelta: {x: 62.018127, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1949000563
@@ -4244,7 +5162,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 682, y: -54}
+  m_AnchoredPosition: {x: 577, y: -54}
   m_SizeDelta: {x: 62.018127, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2144783613
